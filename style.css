@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #121212;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+.nav-bar {
+  background-color: #000;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+  border-radius: 6px;
+}
+
+.links {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: #f39c12;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search {
+  background-color: #000;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  padding: 0.4rem 2rem 0.4rem 1rem;
+  color: white;
+  width: 180px;
+  transition: width 0.3s ease;
+}
+
+.search:focus {
+  outline: none;
+  width: 220px;
+}
+
+.glass {
+  position: absolute;
+  right: 10px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.line {
+  width: 1px;
+  height: 25px;
+  background-color: white;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .nav-bar {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .icons {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
